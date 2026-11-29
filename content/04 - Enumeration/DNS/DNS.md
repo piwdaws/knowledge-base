@@ -81,3 +81,7 @@ root.inlanefreight.htb. 2 604800 86400 2419200 604800
 By looking at the A record we discover multiple link domain name to direct ip address
 
 From here we can try do Zone Transfer to any one of these to enumerate more.
+
+---
+
+See [[Attacking DNS]] for subdomain takeover, faster subdomain discovery, and DNS spoofing.

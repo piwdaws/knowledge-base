@@ -20,3 +20,8 @@ netexec smb 10.129.42.197 -u user -p password --shares   # list shares + permiss
 
 ---
 - Pass the Hash: swap `-p password` for `-H <hash>` — see [[Pass The Hash]]
+
+---
+- NetExec is the renamed successor of **CrackMapExec (CME)** — older writeups/commands using `crackmapexec` use the same flags, just swap the binary name
+- Enumerate logged-on users across a subnet: `--loggedon-users`
+- Run a command directly: `-x '<cmd>' --exec-method smbexec` (cmd) or `-X '<ps>'` (PowerShell) — see [[PsExec Family]]

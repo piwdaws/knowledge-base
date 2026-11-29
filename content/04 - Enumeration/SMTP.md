@@ -6,3 +6,7 @@ telnet 10.129.128.1 25
 ```
 
 For list of command can refer to this [[SMTP Command]]
+
+---
+
+See [[Attacking Email Services]] for username enumeration, password spraying, and open relay abuse.

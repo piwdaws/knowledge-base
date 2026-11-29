@@ -20,3 +20,7 @@ smbclient -L //192.168.10.1 -U username -W DOMAIN NAME
 ```bash
 smbclient //192.168.10.1/SHARENAME
 ```
+
+---
+
+See [[Attacking SMB]] for null-session abuse, RCE, Pass the Hash, and forced authentication.
