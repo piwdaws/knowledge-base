@@ -9,7 +9,7 @@
 
 # Normal Ping (Same Network)
 
-- PC0 initiates a `ping` to PC1 (`192.168.1.20`), generating an **ICMP Echo Request**.
+- PC0  `ping` to PC1 (`192.168.1.20`), generating an **ICMP Echo Request**.
 - Because PC0 does not have PC1's MAC address in its ARP cache, it holds the ICMP packet and broadcasts an **ARP Request** asking which device owns `192.168.1.20`.
 - PC1 receives the request and responds with a unicast **ARP Reply** containing its MAC address.
 - PC0 saves PC1's MAC address in its ARP table, encapsulates the waiting **ICMP Echo Request** in an Ethernet frame, and sends it to PC1.
