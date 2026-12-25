@@ -1,0 +1,5 @@
+- First-order = input from THIS request goes straight into a query (everything above)
+- Second-order = input gets safely stored now, but a LATER request pulls it back out and uses it unsafely in a different query
+- Also called "stored SQL injection"
+- Happens because devs correctly sanitize the SAVE step, then wrongly trust the data once it's "already in the database" — the read-back step is where the real injection happens
+- Look for: any field that gets saved (profile name, comment, etc.) and is later reused in a query elsewhere in the app (not just redisplayed as text)
